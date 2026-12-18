@@ -5,3 +5,5 @@ local function main()
 		turtle.forward()
 	end
 end
+
+main()
