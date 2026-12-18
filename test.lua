@@ -4,25 +4,20 @@ local function main()
 	local j = 0
 	while j < 3 do
 		for i = 1, 6, 1 do
-
 			turtle.forward()
-
 		end
 
-    if j % 2 ~= 0 then
-
-		turtle.turnRight()
-		turtle.forward()
-		turtle.turnRight()
-		j = j + 1
-
-  else
-
-		turtle.turnLeft()
-		turtle.forward()
-		turtle.turnLeft()
-		j = j + 1
-
+		if j % 2 ~= 0 then
+			turtle.turnRight()
+			turtle.forward()
+			turtle.turnRight()
+			j = j + 1
+		else
+			turtle.turnLeft()
+			turtle.forward()
+			turtle.turnLeft()
+			j = j + 1
+		end
 	end
 end
 
