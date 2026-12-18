@@ -25,20 +25,20 @@ local function main()
 				j = j + 1
 			end
 		end
-		turtle.right()
-		turtle.right()
+		turtle.turnRight()
+		turtle.turnRight()
 
 		for i = 1, 6, 1 do
 			turtle.forward()
 		end
 
-		turtle.right()
+		turtle.turnRight()
 
 		for i = 1, 6, 1 do
 			turtle.forward()
 		end
 
-		turtle.right()
+		turtle.turnRight()
 
 		turtle.down()
 	end
