@@ -25,6 +25,21 @@ local function main()
 				j = j + 1
 			end
 		end
+		turtle.right()
+		turtle.right()
+
+		for i = 1, 6, 1 do
+			turtle.forward()
+		end
+
+		turtle.right()
+
+		for i = 1, 6, 1 do
+			turtle.forward()
+		end
+
+		turtle.right()
+
 		turtle.down()
 	end
 end
