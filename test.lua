@@ -7,7 +7,7 @@ local function main()
 			turtle.forward()
 		end
 
-		if j % 2 ~= 0 then
+		if j % 2 == 0 then
 			turtle.turnRight()
 			turtle.forward()
 			turtle.turnRight()
