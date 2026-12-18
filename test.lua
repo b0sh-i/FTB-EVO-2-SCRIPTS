@@ -8,7 +8,7 @@ local function main()
 		end
 		turtle.turnRight()
 		turtle.forward()
-		turtle.turnLeft()
+		turtle.turnRight()
 		j = j + 1
 	end
 end
