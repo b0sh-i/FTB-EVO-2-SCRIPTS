@@ -1,8 +1,15 @@
 -- Test
 
 local function main()
-	for i = 1, 6, 1 do
+	local j = 0
+	while j < 3 do
+		for i = 1, 6, 1 do
+			turtle.forward()
+		end
+		turtle.turnRight()
 		turtle.forward()
+		turtle.turnLeft()
+		j = j + 1
 	end
 end
 
