@@ -6,11 +6,12 @@ local function main()
 		if turtle.getFuelLevel() == 80 then
 			turtle.refuel(3)
 		end
-		while j < 3 do
+		while j <= 7 do
 			for i = 1, 6, 1 do
 				turtle.digDown()
 				turtle.suckDown()
 				turtle.forward()
+				turtle.digDown()
 			end
 
 			if j % 2 == 0 then
