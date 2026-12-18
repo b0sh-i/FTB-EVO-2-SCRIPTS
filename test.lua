@@ -1,7 +1,7 @@
 -- Test
 
 local function main()
-	for i = 1, 7, 1 do
+	for i = 1, 6, 1 do
 		turtle.forward()
 	end
 end
