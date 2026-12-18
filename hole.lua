@@ -13,7 +13,7 @@ local function main()
 				turtle.digDown()
 			end
 
-			if j % 2 == 0 then
+			if j % 2 ~= 0 then
 				turtle.turnRight()
 				turtle.forward()
 				turtle.turnRight()
