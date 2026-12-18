@@ -6,9 +6,16 @@ local function main()
 		for i = 1, 6, 1 do
 			turtle.forward()
 		end
+    if j % 2 ~= 0 do
+
 		turtle.turnRight()
 		turtle.forward()
 		turtle.turnRight()
+		j = j + 1
+  else
+		turtle.turnLeft()
+		turtle.forward()
+		turtle.turnLeft()
 		j = j + 1
 	end
 end
