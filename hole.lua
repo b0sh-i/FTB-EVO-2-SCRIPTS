@@ -1,12 +1,11 @@
 -- Hole digger useing CC: Tweaked
 
 local function main()
-	local j = 0
 	while true do
 		if turtle.getFuelLevel() == 80 then
 			turtle.refuel(3)
 		end
-		while j <= 7 do
+		for j = 1, 6, 1 do
 			for i = 1, 6, 1 do
 				turtle.digDown()
 				turtle.suckDown()
