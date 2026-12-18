@@ -2,7 +2,7 @@
 
 local function main()
 	while true do
-		if turtle.getFuelLevel() == 80 then
+		if turtle.getFuelLevel() <= 80 then
 			turtle.refuel(3)
 		end
 		for j = 1, 6, 1 do
