@@ -8,10 +8,8 @@ local function main()
 		for j = 1, 2, 1 do
 			for i = 1, 2, 1 do
 				turtle.digDown()
-				turtle.suckDown()
 				turtle.forward()
 				turtle.digDown()
-				turtle.suckDown()
 			end
 
 			if j % 2 ~= 0 then
@@ -31,10 +29,8 @@ local function main()
 
 		for i = 1, 2, 1 do
 			turtle.digDown()
-			turtle.suckDown()
 			turtle.forward()
 			turtle.digDown()
-			turtle.suckDown()
 		end
 
 		turtle.turnLeft()
