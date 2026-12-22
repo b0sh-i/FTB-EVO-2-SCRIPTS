@@ -26,7 +26,9 @@ local function main()
 			end
 		end
 
-		--turtle.down()
+		for i = 1, 2, 1 do
+			turtle.forward()
+		end
 		k = k + 1
 	end
 end
