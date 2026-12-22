@@ -5,8 +5,8 @@ local function main()
 		if turtle.getFuelLevel() <= 80 then
 			turtle.refuel(3)
 		end
-		for j = 1, 2, 1 do
-			for i = 1, 2, 1 do
+		for j = 1, 6, 1 do
+			for i = 1, 6, 1 do
 				turtle.digDown()
 				turtle.forward()
 				turtle.digDown()
@@ -27,7 +27,7 @@ local function main()
 			end
 		end
 
-		for i = 1, 2, 1 do
+		for i = 1, 6, 1 do
 			turtle.digDown()
 			turtle.forward()
 			turtle.digDown()
@@ -35,13 +35,13 @@ local function main()
 
 		turtle.turnLeft()
 
-		for i = 1, 2, 1 do
+		for i = 1, 6, 1 do
 			turtle.forward()
 		end
 
 		turtle.turnLeft()
 
-		for i = 1, 2, 1 do
+		for i = 1, 6, 1 do
 			turtle.forward()
 		end
 
