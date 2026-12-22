@@ -42,6 +42,9 @@ local function main()
 			turtle.forward()
 		end
 
+		turtle.turnLeft()
+		turtle.turnLeft()
+
 		k = k + 1
 	end
 end
