@@ -26,15 +26,6 @@ local function main()
 		end
 
 		--turtle.down()
-		turtle.turnLeft()
-		turtle.turnLeft()
-		for i = 1, 2, 1 do
-			turtle.forward()
-		end
-		turtle.turnRight()
-		for i = 1, 2, 1 do
-			turtle.forward()
-		end
 	end
 end
 
