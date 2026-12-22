@@ -29,6 +29,19 @@ local function main()
 		for i = 1, 2, 1 do
 			turtle.forward()
 		end
+
+		turtle.turnLeft()
+
+		for i = 1, 2, 1 do
+			turtle.forward()
+		end
+
+		turtle.turnLeft()
+
+		for i = 1, 2, 1 do
+			turtle.forward()
+		end
+
 		k = k + 1
 	end
 end
