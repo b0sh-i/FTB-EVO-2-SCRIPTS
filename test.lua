@@ -24,6 +24,8 @@ local function main()
 				j = j + 1
 			end
 		end
+
+		--turtle.down()
 		turtle.turnLeft()
 		turtle.turnLeft()
 		for i = 1, 2, 1 do
@@ -33,8 +35,6 @@ local function main()
 		for i = 1, 2, 1 do
 			turtle.forward()
 		end
-
-		--turtle.down()
 	end
 end
 
