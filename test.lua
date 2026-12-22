@@ -1,8 +1,7 @@
 -- Test
 
 local function main()
-	local k = 0
-	while k < 1 do
+	while true do
 		if turtle.getFuelLevel() <= 80 then
 			turtle.refuel(3)
 		end
@@ -44,8 +43,6 @@ local function main()
 
 		turtle.turnLeft()
 		turtle.turnLeft()
-
-		k = k + 1
 	end
 end
 
